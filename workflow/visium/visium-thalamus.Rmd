@@ -31,8 +31,6 @@ library(plotly)
 library(Seurat)
 library(patchwork)
 library(sceasy)
-library(reticulate)
-library(spacexr)
 library(SummarizedExperiment)
 library(SpatialExperiment)
 ```
@@ -41,24 +39,12 @@ library(SpatialExperiment)
 # Additional options
 set.seed(2570)
 source('helpers.R')
-use_condaenv("../../menv")
 
 # Specify the number of available cores
 n_cores <- future::availableCores()
 options(future.globals.maxSize=500000 * 1024^2,   # 500G (1000 * 1024^2 = 1G)
         mc.cores=n_cores,
         future.rng.onMisuse="ignore")
-
-# Import scanpy in R
-sc <- import("scanpy")
-```
-
-```{python ppackages}
-import anndata as ad
-import scanpy as sc
-import pandas as pd
-import numpy as np
-import os
 ```
 
 ```{r config}

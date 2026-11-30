@@ -89,20 +89,6 @@ print(paste("Input file path:", input_path))
 print(seurat)
 ```
 
-## Staining images
-
-```{r hne_images, results='asis'}
-p <- SpatialFeaturePlot(
-    seurat,
-    features="nCount_Spatial",
-    alpha=c(0, 0)) + 
-    theme(legend.position="none")
-hne_svg <- file.path(out_dir, "HnE_image.svg")
-ggsave(hne_svg, p, device="svg")
-print(p)
-link_plot(hne_svg)
-```
-
 # Genes of interest {.tabset}
 
 The following genes of interest are explored across the image set. Gene not present

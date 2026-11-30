@@ -57,7 +57,6 @@ preprocessed by [Schulmann et al.](https://www.biorxiv.org/content/10.1101/2024.
 | Input | Path | Required content | Purpose |
 | --- | --- | --- | --- |
 | Pre-filtered Visium Seurat object | `../../input/Schulmann_visium/Visium_thal_seurat.rds` | Processed anterior and posterior human thalamus Visium data from Schulmann et al. | Input to `workflow/visium/visium-thalamus.Rmd` |
-| Cell-type AnnData files | Paths listed in `workflow/visium/visium-thalamus.Rmd` | Neuronal subtype annotations used for marker selection or transferred labels | Supports spatial marker-gene visualization |
 
 ## Analysis packages
 

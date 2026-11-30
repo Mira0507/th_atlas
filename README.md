@@ -9,7 +9,11 @@ using Visium spatial transcriptomics ([Trujillo et al.](https://doi.org/10.21203
 
 ### *STMN2* cryptic exon detection
 
-![schematic](schematic/ce.png)
+![schematic_ce](schematic/ce.png)
+
+### Spatial transcriptomics
+
+![schematic_visium](schematic/visium.png)
 
 ## Full methods
 
